@@ -1,0 +1,201 @@
+/* this is some magical font-importing.  
+you'll learn about it later. */
+@import url('https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;1,900&display=swap');
+
+body {
+  margin: 0;
+  font-family: Roboto, serif;
+}
+
+.header {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+
+}
+
+.header .logo img{
+    width:240px;
+    height: auto;
+    float: left;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+a:hover{
+    color: grey;
+}
+
+.links{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 50px;
+    align-items: center;
+    gap: 16px;
+}
+
+.container{
+    display: flex;
+    background-color: rgb(41, 37, 37);
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+    gap: 16px;
+    color: rgb(250, 239, 239);
+}   
+.header-text{
+    margin-left: 100px;
+    text-align: left;
+    width: 600px;
+}
+.header-text h1{
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+.header-text p{ 
+    font-size: 1rem;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.but{
+    background-color: #3882F6;
+    color: rgb(250, 239, 239);
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.but:hover{
+    background-color: rgb(66, 141, 227);
+
+}
+
+.placeholder{
+    background-color: rgb(136, 130, 130);
+    width: 600px;
+    height: 250px;
+    margin-right: 100px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin: 60px 0 0 80px;
+}
+.placeholder:hover{
+    background-color: rgb(156, 150, 150);
+}
+
+.title{
+  font-size: 2rem;
+  font-weight: 900;
+  text-align: center;
+  margin: 2rem;
+}
+
+.container2{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 2rem;
+    margin-bottom: 6rem;
+
+}
+
+.info-box{
+  max-width: 150px;
+    text-align: center;
+}
+
+.info-box .img-class {
+  width: 150px;
+  height: 150px;
+  border: solid 3px rgb(86, 131, 230);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.quotes {
+    display: flex;
+    background-color:#E5E7EB;
+    padding: 120px 300px;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.quote {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #1F2937; 
+    font-style: oblique;
+}
+
+.author {
+    align-self: flex-end;
+    font-size: 1rem;
+    font-weight: bold;
+    padding-top: 15px;
+    font-weight: bold;
+}
+
+.call-to-action {
+    background-color:#3882F6;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 40px 0;
+    border-radius: 6px;
+    width: 70%;
+    margin: 80px auto ;    
+}
+
+.call-to-action .but2{
+    border: 2px solid rgb(255, 255, 255);
+    background-color: #3882F6;
+    color: rgb(250, 239, 239);
+    padding: 8px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.but2:hover{
+    background-color: rgb(66, 141, 227);
+    
+}
+    
+.banner {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    color: #E5E7EB;
+      font-family: Roboto, serif;
+
+}
+
+h3 {
+    margin: 5px 0px;
+}
+
+footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: #E5E7EB;
+    padding: 40px;
+ }
