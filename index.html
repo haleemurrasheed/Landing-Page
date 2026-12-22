@@ -2,74 +2,75 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;0,900;1,300&display=swap">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <div class="header">
-        <div class="logo">
-        <img src="img/mlogo.png" alt="My Logo">        
-        </div>
-    
-    <ul class="links">
-        <li><a href="#">About</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">Contact</a></li>
-    </ul>
-    </div>
+    <header class="header">
+        <img class="logo" src="img/mlogo.png" alt="My Logo">
+        <nav class="nav">
+            <ul class="links">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="container">
-        <div class="header-text">
-        <h1>Welcome to My website</h1>
-        <p>This is a simple landing page created with HTML and CSS. Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ratione ex, perferendis sunt similique modi quos maxime quo asperiores corporis quis quasi officia? Eligendi, magni illo quia maxime possimus aliquam.</p>
-           
-        <button class="but">Sign up</button>
-        </div> 
-        <div class="placeholder">This is a placeholder for an image</div>
-    </div>
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Welcome to My Website</h1>
+                <p>This is a simple landing page created with HTML and CSS. Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ratione ex, perferendis sunt similique modi quos maxime quo asperiores corporis quis quasi officia?</p>
+                <button type="button" class="btn btn-primary">Sign up</button>
+            </div>
+            <div class="hero-image">This is a placeholder for an image</div>
+        </section>
 
-    <div class="title">Random Information</div>
+        <section class="info">
+            <h2>Random Information</h2>
+            <div class="info-list">
+                <figure class="info-box">
+                    <div class="frame"></div>
+                    <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+                </figure>
+                <figure class="info-box">
+                    <div class="frame"></div>
+                    <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+                </figure>
+                <figure class="info-box">
+                    <div class="frame"></div>
+                    <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+                </figure>
+                <figure class="info-box">
+                    <div class="frame"></div>
+                    <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+                </figure>
+            </div>
+        </section>
 
-        <section class="container2">
-            
-        <div class="info-box">
-            <div class="img-class"> <img src="" alt="Picture 4"></div>
-            <div class="text"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p></div>
-        </div>
-        <div class="info-box">
-            <div class="img-class"> <img src="" alt="Picture 2"></div>
-            <div class="text"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p></div>
-        </div>
-        <div class="info-box">
-            <div class="img-class"> <img src="" alt="Picture 3"></div>
-            <div class="text"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p></div>
-        </div>
-        <div class="info-box">
-            <div class="img-class"> <img src="" alt="Picture 4"></div>
-            <div class="text"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p></div>
-        </div>
+        <figure class="quote">
+            <blockquote>If you can dream it, you can do it.</blockquote>
+            <figcaption>– Walt Disney</figcaption>
+        </figure>
 
-        
-    </section>
+        <section class="cta">
+            <div>
+                <h2>Call to action! It's time!</h2>
+                <p>Sign up for our product by clicking that button right over there!</p>
+            </div>
+            <button type="button" class="btn btn-secondary">Sign up</button>
+        </section>
+    </main>
 
-    <section class="quotes">
-        <div class="quote">If you can dream it, you can do it. ..................................</div>
-        <div class="author">– Walt Disney</div>
-    </section>
-
-
-    <section class="call-to-action">
-        <div class="banner">
-            <h3>Call to action! It's time!</h3>
-            <div>Sign up for our product by clicking that button right over there!</div></div>
-            <button class="but2">Sign up</button>
-        
-    </section>
-
-    <footer>
-        <span>Copyright © Haleem ur Rasheed 2025</span>
+    <footer class="footer">
+        <p>Copyright © Haleem ur Rasheed 2025</p>
     </footer>
+    
 </body>
 </html>
